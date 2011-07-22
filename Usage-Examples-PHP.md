@@ -1,8 +1,7 @@
 **Querying game servers**
 `Querying a GoldSrc game server listening on IP 192.168.0.114 and port 27016`
 ```php5
-$serverIp = new InetAddress("192.168.0.114");
-$server = new GoldSrcServer($serverIp, 27016);
+$server = new GoldSrcServer('192.168.0.114', 27016);
 $server->initialize();
 echo $server->getPlayers();
 ```
