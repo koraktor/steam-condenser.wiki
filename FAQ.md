@@ -12,4 +12,4 @@ I'll always try to support as many games as possible, usually all of Valve's gam
 [issues]: https://github.com/koraktor/steam-condenser/issues
 
 ### Will there be support for leaderboards?
-Yes, definitely. If you can't wait for it, [[contribute]] your own implementation.
+Yes, definitely. The implementation is currently work-in-progress in the [leaderboards](https://github.com/koraktor/steam-condenser/tree/leaderboards) branch.
