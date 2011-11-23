@@ -4,14 +4,14 @@
 server_ip = IPAddr.new("192.168.0.114")
 server = GoldSrcServer.new(server_ip, 27016)
 server.init
-puts server.get_players
+puts server.players
 ```
 
 **Querying master servers**
 `Querying the GoldSrc master server and getting a random GoldSrc server`
 ```rb
 master = MasterServer.new(*MasterServer::GOLDSRC_MASTER_SERVER)
-servers = master.get_servers
+servers = master.servers
 random_server = servers[rand(servers.length)]
 server = GoldSrcServer.new(*random_server)
 ```
