@@ -23,7 +23,7 @@ $server = new GoldSrcServer($randomServer[0], $randomServer[1]);
 
 **Controlling game servers using RCON**
 
-Executing the command status on a local Source server and displaying the output
+Executing the command `status` on a local Source server and displaying the output
 ```php
 <?php
 $server = new SourceServer('127.0.0.1');
