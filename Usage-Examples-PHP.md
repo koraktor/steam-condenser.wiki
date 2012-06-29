@@ -1,5 +1,15 @@
 **Querying game servers**
 
+
+Querying a Source game server listening on IP 192.168.0.114 and port 27016
+```php
+<?php
+$server = new SourceServer('192.168.0.114', 27015);
+$server->initialize();
+print_r($server->getPlayers());
+?>
+```
+
 Querying a GoldSrc game server listening on IP 192.168.0.114 and port 27016
 ```php
 <?php
