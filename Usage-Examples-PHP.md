@@ -1,7 +1,7 @@
 **Querying game servers**
 
 
-Querying a Source game server listening on IP 192.168.0.114 and port 27016
+Querying a Source game server listening on IP 192.168.0.114 and port 27015
 ```php
 <?php
 $server = new SourceServer('192.168.0.114', 27015);
