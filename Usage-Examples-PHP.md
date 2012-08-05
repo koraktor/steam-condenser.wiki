@@ -53,7 +53,7 @@ catch(RCONNoAuthException $e) {
 Getting the Steam Community profile of Valve's Adrian Finol and his TF2 achievements
 ```php
 <?php
-$id = new SteamId('demomenz');
+$id = SteamId::create('demomenz');
 $stats = $id->getGameStats('tf2');
 $achievements = $stats->getAchievements();
 ?>
