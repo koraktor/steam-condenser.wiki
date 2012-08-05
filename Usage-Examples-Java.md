@@ -38,7 +38,7 @@ catch(RCONNoAuthException e) {
 **Getting information from the Steam Community**
 `Getting the Steam Community profile of Valve's Adrian Finol and his TF2 achievements`
 ```java
-SteamId id = new SteamId("demomenz");
+SteamId id = SteamId.create("demomenz");
 GameStats stats = id.getGameStats("tf2");
 List<GameAchievement> achievements = stats.getAchievements();
 ```
