@@ -28,7 +28,7 @@ InetAddress serverIp = new InetAddress("127.0.0.1");
 SourceServer server = new SourceServer(serverIp);
 try {
   server.rconAuth("passw0rd");
-  System.out.println(server.rconExec("status");
+  System.out.println(server.rconExec("status"));
 }
 catch(RCONNoAuthException e) {
   System.err.println("Could not authenticate with the game server.");
