@@ -1,7 +1,7 @@
 **Querying game servers**
 `Querying a GoldSrc game server listening on IP 192.168.0.114 and port 27016`
 ```java
-InetAddress serverIp = new InetAddress("192.168.0.114");
+InetAddress serverIp = InetAddress.getByName("192.168.0.114");
 GoldSrcServer server = new GoldSrcServer(serverIp, 27016);
 server.initialize();
 System.out.println(server.getPlayers());
@@ -24,7 +24,7 @@ GoldSrcServer server = new GoldSrcServer(randomServer.getAddress(),
 **Controlling game servers using RCON**
 `Executing the command status on a local Source server and displaying the output`
 ```java
-InetAddress serverIp = new InetAddress("127.0.0.1");
+InetAddress serverIp = InetAddress.getByName("127.0.0.1");
 SourceServer server = new SourceServer(serverIp);
 try {
   server.rconAuth("passw0rd");
